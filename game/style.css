@@ -1,0 +1,26 @@
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  gap: 12px;
+}
+
+.hole {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+  background-color: white;
+  border: 3px solid black;
+  border-radius: 16px;
+}
+
+.chicken {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  transform: translateY(100%);
+  transition: transform 0.15s;
+}
+
+.chicken.up {
+  transform: translateY(0);
+}

@@ -4,11 +4,11 @@
 
 ## 用 StackBlitz 開（不用安裝）
 
-1. 用 Chrome 或 Edge 打開 <https://stackblitz.com/github/Dong-Chen-1031/hono-leaderboard-starter>
+1. 用 Chrome 或 Edge 打開 <https://stackblitz.com/github/Dong-Chen-1031/hono-leaderboard-starter?file=server.js>
 2. 等它自己安裝、跑起來（大約 1 分鐘）。
 3. 右邊出現一個網頁，上面寫 `404 Not Found`，這樣就對了。
 
-改的東西會自動生效，不用登入。要把自己改的留下來，才需要登入 StackBlitz 再 Fork。
+改的東西存檔（Ctrl+S／⌘S）就會生效，不用登入。存檔後會變成一份你自己的副本；想把它留下來，右上角登入（Sign in）就好。
 
 ## 在自己的電腦跑
 
